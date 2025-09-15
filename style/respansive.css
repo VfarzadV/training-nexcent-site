@@ -1,0 +1,2496 @@
+@media screen and (max-width: 2000px) {
+.container{
+    width: 1440px;
+}
+header section div h1{
+font-size: 72px;
+font-weight: 600;
+line-height: 76px;
+}
+header section div img {
+  width: 480px;
+}
+.Clients img{
+    width: 58px;
+}
+.community > :last-child div h4{
+    font-size: 34px;
+  font-weight: 700;
+  line-height: 44px;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 46px;
+  font-weight: 700;
+  line-height: 56px;
+  display: flex;
+}
+.Pixelgrade > :first-child img{
+    width: 580px;
+}
+.reinvent > div > :first-child h3{
+    font-size: 48px;
+  font-weight: 700;
+  line-height: 58px;
+}
+.design > :last-child > h3{
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 54px;
+}
+.design > :first-child > img {
+  width: 580px;
+}
+.Smith_image img {
+  width: 470px;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 56px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 8px;
+  font-size: 18px;
+}
+.marketing_itemtxt h3 {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 32px;
+}
+.Pellentesque_txt {
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 90px;
+}
+}
+
+@media screen and (max-width: 1750px) {
+.container{
+    width: 1280px;
+}
+nav > div > ul > li {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+}
+nav > div > button {
+  width: 110px;
+  height: 54px;
+  font-size: 18px;
+  font-weight: 500;
+}
+header section div h1{
+font-size: 64px;
+font-weight: 600;
+line-height: 76px;
+}
+header section div img {
+  width: 430px;
+}
+header section div button {
+  width: 134px;
+  height: 60px;
+  padding: 8px 28px;
+  font-size: 18px;
+  line-height: 24px;
+}
+.Clients h3 {
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 50px;
+}
+.Clients img{
+    width: 54px;
+}
+.Clients > :last-child {
+  column-gap: 80px;
+}
+.community > :first-child h3 {
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 54px;
+}
+.community > :last-child div {
+  width: 400px;
+  height: 350px;
+  padding: 24px 32px;
+  gap: 8px;
+}
+.community > :last-child div h4{
+    font-size: 32px;
+  font-weight: 600;
+  line-height: 38px;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 40px;
+  font-weight: 700;
+  line-height: 50px;
+}
+.Pixelgrade > :first-child img{
+    max-width:440px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 16px;
+  line-height: 26px;
+}
+.Pixelgrade > :last-child button {
+  width: 150px;
+  height: 50px;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.reinvent > div > :first-child h3{
+    font-size: 44px;
+  font-weight: 700;
+  line-height: 52px;
+}
+.reinvent > div > :first-child p {
+  font-size: 18px;
+  line-height: 28px;
+}
+.reinvent > div > :last-child > div img {
+  width: 50px;
+  margin-right: 28px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+}
+.design > :last-child > h3{
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 50px;
+}
+.design > :last-child > p {
+  width: 780px;
+  font-size: 16px;
+  line-height: 26px;
+}
+.design > :last-child > button {
+  width: 150px;
+  height: 56px;
+  padding: 12px 24px;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.design > :first-child > img {
+  width: 440px;
+}
+.Smith_image img {
+  width: 380px;
+}
+.Smith_discription :first-child p {
+  font-size: 18px;
+  line-height: 26px;
+}
+.Smith_discription :first-child h4 {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 28px;
+}
+.Smith_discription :first-child span {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 44px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 14px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 20px;
+}
+.marketing .marketing_title > h2 {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 44px;
+}
+.marketing .marketing_title > p {
+  font-size: 18px;
+  line-height: 24px;
+  max-width: 800px;
+}
+.marketing_itemtxt {
+  width: 340px;
+  height: 150px;
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24px;
+}
+.marketing_itemtxt div p {
+  font-size: 18px;
+  font-weight: 400;
+}
+.Pellentesque_txt {
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 70px;
+}
+.Pellentesque_btn button {
+  width: 150px;
+  height: 50px;
+  padding: 8px 24px;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 20px;
+}
+.footer .footer_support h3 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 26px;
+}
+.footer > :first-child {
+  font-size: 16px;
+  line-height: 24px;
+}
+.footer .footer_support a {
+    font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+}
+}
+
+@media screen and (max-width: 1750px) {
+.container{
+    width: 1000px;
+}
+nav > div img {
+  width: 38px;
+  height: 24px;
+  margin-right: 10px;
+}
+nav > div h3 {
+  font-size: 28px;
+}
+nav :last-child {
+  column-gap: 8px;
+}
+nav > div > ul > li {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20px;
+}
+nav > div > button {
+  width: 100px;
+  height: 48px;
+  font-size: 16px;
+  font-weight: 500;
+}
+header section {
+  display: block;
+  margin-top: 94px;
+  
+}
+header section div h1{
+    text-align: center;
+font-size: 54px;
+font-weight: 600;
+line-height: 70px;
+}
+header section div p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  text-align: center;
+}
+header section div img {
+  width: 350px;
+  text-align: center;
+}
+.header_img {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+header section div button {
+  width: 110px;
+  height: 50px;
+  padding: 6px 20px;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0 auto;
+}
+.Clients h3 {
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 48px;
+}
+.Clients img{
+    width: 48px;
+}
+.Clients > :last-child {
+  column-gap: 50px;
+}
+.community > :first-child h3 {
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 48px;
+}
+.community > :first-child p {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.community > :last-child div {
+  width: 320px;
+  height: 310px;
+  padding: 24px 32px;
+  gap: 8px;
+}
+.community > :last-child div img {
+  width: 70px;
+}
+.community > :last-child div h4{
+    font-size: 26px;
+  font-weight: 600;
+  line-height: 32px;
+}
+.community > :last-child div span {
+  font-size: 16px;
+  line-height: 24px;
+}
+.Pixelgrade {
+  display: block;
+  text-align: center;
+  margin: 80px auto 0;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 30px;
+  font-weight: 700;
+  line-height: 40px;
+  margin: 40px auto;
+}
+.Pixelgrade > :first-child img{
+    max-width:400px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 16px;
+  line-height: 26px;
+  margin: 20px auto;
+}
+.Pixelgrade > :last-child button {
+  width: 150px;
+  height: 50px;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.reinvent > div {
+  display: block;
+  justify-content: center;
+}
+.reinvent > div > :first-child h3{
+    font-size: 44px;
+  font-weight: 700;
+  line-height: 52px;
+  text-align: center;
+}
+.reinvent > div > :first-child p {
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.reinvent > div > :last-child {
+  margin: 0 auto;
+  padding-left: 30px;
+}
+.reinvent > div > :last-child > div img {
+  width: 50px;
+  margin-right: 28px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 36px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+}
+.design {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.design > :first-child{
+    margin-bottom: 40px;
+}
+.design > :last-child > h3{
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 50px;
+  text-align: center;
+}
+.design > :last-child > p {
+  width: 780px;
+  font-size: 16px;
+  line-height: 26px;
+  text-align: center;
+}
+.design > :last-child > button {
+  width: 150px;
+  height: 56px;
+  padding: 12px 24px;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+  display: flex;
+  margin: 0 auto;
+}
+.design > :first-child > img {
+  width: 440px;
+}
+.Smith .container{
+    display: flex;
+    flex-direction: column;
+}
+.Smith_image{
+    margin-right:0 ;
+}
+.Smith_image img {
+  width: 420px;
+}
+.Smith_discription :first-child p {
+  font-size: 18px;
+  line-height: 26px;
+  text-align: center;
+}
+.Smith_discription :first-child h4 {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: center;
+}
+.Smith_discription :first-child span {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+
+}
+.Smith_discription .Smith_logos {
+    justify-content: center;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 44px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 16px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 20px;
+}
+.marketing .marketing_title > h2 {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 44px;
+}
+.marketing .marketing_title > p {
+  font-size: 18px;
+  line-height: 24px;
+  max-width: 800px;
+}
+.marketing_itemtxt {
+  width: 280px;
+  height: 150px;
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24px;
+}
+.marketing_itemtxt div p {
+  font-size: 18px;
+  font-weight: 400;
+}
+.Pellentesque_txt {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 60px;
+}
+.Pellentesque_btn button {
+  width: 150px;
+  height: 50px;
+  padding: 8px 24px;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 20px;
+}
+.footer .footer_support h3 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 26px;
+}
+.footer > :first-child {
+  font-size: 16px;
+  line-height: 24px;
+  width: 250px;
+}
+.footer .footer_support a {
+    font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+
+}
+.footer > :last-child input {
+  width: 250px;
+}
+}
+
+@media screen and (max-width: 1250px) {
+.container{
+    width: 800px;
+}
+nav > div > ul{
+  display: none !important;
+}
+
+.hamburger{
+  display: flex !important;
+}
+nav > div > ul.active {
+  grid-template-columns: auto auto auto auto auto auto;
+  column-gap: 28px;
+}
+
+nav > div > button {
+  width: 100px;
+  height: 48px;
+  font-size: 16px;
+  font-weight: 500;
+}
+header section div h1{
+    text-align: center;
+font-size: 50px;
+font-weight: 600;
+line-height: 64px;
+}
+.Clients h3 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 40px;
+}
+.Clients img{
+    width: 44px;
+}
+.Clients > :last-child {
+  column-gap: 36px;
+}
+.community > :first-child h3 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 42px;
+}
+.community > :last-child div {
+  width: 240px;
+  height: 300px;
+  padding: 24px 32px;
+  gap: 8px;
+}
+.community > :last-child div img {
+  width: 50px;
+}
+.community > :last-child div h4{
+    font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  max-width: 100%;
+  flex-wrap: wrap;
+  margin: 10px auto;
+}
+.community > :last-child div span {
+  font-size: 16px;
+  line-height: 24px;
+}
+.Pixelgrade {
+  display: block;
+  text-align: center;
+  margin: 80px auto 0;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 30px;
+  font-weight: 700;
+  line-height: 40px;
+  margin: 40px auto;
+}
+.Pixelgrade > :first-child img{
+    max-width:350px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 16px;
+  line-height: 26px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.Pixelgrade > :last-child button {
+  width: 120px;
+  height: 42px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+.reinvent > div > :first-child h3{
+    font-size: 36px;
+  font-weight: 600;
+  line-height: 42px;
+  text-align: center;
+}
+.reinvent > div > :first-child p {
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.reinvent > div > :last-child {
+  margin: 0 auto;
+  padding-left: 30px;
+}
+.reinvent > div > :last-child > div img {
+  width: 42px;
+  margin-right: 22px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 30px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.design > :first-child{
+    margin-bottom: 36px;
+}
+.design > :last-child > h3{
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 42px;
+  text-align: center;
+}
+.design > :last-child > p {
+  width: 780px;
+  font-size: 14px;
+  line-height: 26px;
+  text-align: center;
+}
+.design > :last-child > button {
+  width: 118px;
+  height: 42px;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.design > :first-child > img {
+  width: 340px;
+}
+.Smith_image img {
+  width: 320px;
+}
+.Smith_discription :first-child p {
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+.Smith_discription :first-child h4 {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: center;
+}
+.Smith_discription :first-child span {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+
+}
+.Smith_discription .Smith_logos {
+    justify-content: center;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 36px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 16px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 20px;
+}
+.marketing .marketing_title > h2 {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 38px;
+}
+.marketing .marketing_title > p {
+  font-size: 16px;
+  line-height: 22px;
+  max-width: 800px;
+}
+.marketing_itemtxt {
+  width: 220px;
+  height: 160px;
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 22px;
+}
+.marketing_itemtxt div p {
+  font-size: 16px;
+  font-weight: 400;
+}
+.Pellentesque_txt {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 50px;
+}
+.Pellentesque_btn button {
+  width: 150px;
+  height: 50px;
+  padding: 8px 24px;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 20px;
+}
+.footer .footer_support h3 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 26px;
+}
+.footer > :first-child> :first-child img{
+    width: 170px;
+}
+.footer > :first-child {
+  font-size: 16px;
+  line-height: 24px;
+  width: 220px;
+}
+.footer .footer_Company h3 {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 26px;
+}
+.footer .footer_support a {
+    font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+
+}
+.footer > :last-child p {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 28px;
+}
+.footer > :last-child input {
+  width: 220px;
+  font-size: 16px;
+}
+}
+
+@media screen and (max-width: 1000px) {
+.container{
+    width: 700px;
+}
+ul{
+    display: none !important;
+}
+nav > div > button {
+  width: 80px;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+}
+header section div h1{
+    text-align: center;
+font-size: 40px;
+font-weight: 600;
+line-height: 54px;
+}
+header section div button {
+    width: 90px;
+    height: 40px;
+    padding: 6px 20px;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0 auto;
+}
+header section div img {
+    width: 280px;
+}
+.Clients h3 {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 34px;
+}
+.Clients p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.Clients img{
+    width: 36px;
+}
+.Clients > :last-child {
+  column-gap: 30px;
+}
+.community > :first-child h3 {
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 32px;
+  display: block;
+}
+.community > :first-child p {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+  }
+.community > :last-child div {
+  width: 220px;
+  height: 250px;
+  padding: 18px 26px;
+  gap: 8px;
+}
+.community > :last-child div img {
+  width: 46px;
+}
+.community > :last-child div h4{
+    font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.community > :last-child div span {
+  font-size: 14px;
+  line-height: 20px;
+}
+.Pixelgrade {
+  display: block;
+  text-align: center;
+  margin: 80px auto 0;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+  margin: 40px auto;
+}
+.Pixelgrade > :first-child img{
+    max-width:300px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 14px;
+  line-height: 22px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.Pixelgrade > :last-child button {
+  width: 100px;
+  height: 38px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+.reinvent > div > :first-child h3{
+    font-size: 28px;
+  font-weight: 600;
+  line-height: 36px;
+  text-align: center;
+}
+.reinvent > div > :first-child p {
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.reinvent > div > :last-child {
+  margin: 0 auto;
+  padding-left: 100px;
+}
+.reinvent > div > :last-child > div img {
+  width: 36px;
+  margin-right: 22px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.design > :first-child{
+    margin-bottom: 36px;
+}
+.design > :last-child > h3{
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 36px;
+  text-align: center;
+}
+.design > :last-child > p {
+  width: 630px;
+  font-size: 14px;
+  line-height: 26px;
+  text-align: center;
+  display: flex;
+  margin: 40px auto;
+}
+.design > :last-child > button {
+  width: 100px;
+  height: 40px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.design > :first-child > img {
+  width: 250px;
+}
+.Smith_image img {
+  width: 270px;
+}
+.Smith_discription :first-child p {
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+}
+.Smith_discription :first-child h4 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+  text-align: center;
+}
+.Smith_discription :first-child span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+
+}
+.Smith_discription .Smith_logos {
+    justify-content: center;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 28px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 16px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 20px;
+}
+.marketing .marketing_title > h2 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 30px;
+}
+.marketing .marketing_title > p {
+  font-size: 14px;
+  line-height: 20px;
+  max-width: 800px;
+}
+.marketing_itemtxt {
+  width: 200px;
+  height: 160px;
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+}
+.marketing_itemtxt div p {
+  font-size: 14px;
+  font-weight: 400;
+}
+.Pellentesque_txt {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 30px;
+  text-align: center;
+  max-width: 500px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.Pellentesque_btn button {
+  width: 110px;
+  height: 40px;
+  padding: 8px 18px;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.footer .footer_support h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 22px;
+}
+.footer > :first-child> :first-child img{
+    width: 150px;
+}
+.footer > :first-child {
+  font-size: 14px;
+  line-height: 22px;
+  width: 200px;
+}
+.footer .footer_Company h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+}
+.footer .footer_support a {
+    font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+
+}
+.footer > :last-child p {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 28px;
+}
+.footer > :last-child input {
+  width: 180px;
+  font-size: 12px;
+}
+}
+
+@media screen and (max-width: 800px) {
+.container{
+    width: 500px;
+}
+nav > div > button {
+  width: 80px;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.hamburger {
+  height: 40px;
+  width: 40px;
+}
+nav>div>ul.active{
+  grid-template-columns: auto auto auto;
+}
+header section div h1{
+    text-align: center;
+font-size: 40px;
+font-weight: 600;
+line-height: 54px;
+}
+header section div button {
+    width: 90px;
+    height: 40px;
+    padding: 6px 20px;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0 auto;
+}
+header section div img {
+    width: 200px;
+}
+.Clients h3 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+}
+.Clients p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.Clients img{
+    width: 36px;
+}
+.Clients > :last-child {
+  column-gap: 30px;
+}
+.community > :first-child h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  display: block;
+  width: 500px;
+}
+.community > :first-child p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+  }
+.community > :last-child div {
+  width: 160px;
+  height: 250px;
+  padding: 12px 20px;
+  gap: 8px;
+}
+.community > :last-child div img {
+  width: 40px;
+}
+.community > :last-child div h4{
+    font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.community > :last-child div span {
+  font-size: 12px;
+  line-height: 20px;
+}
+.Pixelgrade {
+  display: block;
+  text-align: center;
+  margin: 80px auto 0;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  margin: 30px auto;
+  width: 500px;
+}
+.Pixelgrade > :first-child img{
+    max-width:230px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 12px;
+  line-height: 20px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.Pixelgrade > :last-child button {
+  width: 86px;
+  height: 34px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.reinvent {
+  margin: 50px 0;
+  padding: 60px 0;
+}
+.reinvent > div > :first-child h3{
+    font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: center;
+}
+.reinvent > div > :first-child p {
+  font-size: 12px;
+  line-height: 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.reinvent > div > :last-child {
+  margin: 0 auto;
+  padding-left: 100px;
+  column-gap: 0;
+}
+.reinvent > div > :last-child > div{
+  width: 250px;
+}
+.reinvent > div > :last-child > div img {
+  width: 30px;
+  margin-right: 18px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.design > :first-child{
+    margin-bottom: 36px;
+}
+.design > :last-child > h3{
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 30px;
+  text-align: center;
+  width: 500px;
+}
+.design > :last-child > p {
+  width: 500px;
+  font-size: 14px;
+  line-height: 26px;
+  text-align: center;
+  display: flex;
+  margin: 30px auto;
+}
+.design > :last-child > button {
+  width: 90px;
+  height: 36px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.design > :first-child > img {
+  width: 220px;
+}
+.Smith_image img {
+  width: 250px;
+}
+.Smith_discription :first-child p {
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+  width: 500px;
+  margin: 28px auto;
+}
+.Smith_discription :first-child h4 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: center;
+}
+.Smith_discription :first-child span {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+
+}
+.Smith_discription .Smith_logos {
+  flex-direction: column;
+  gap: 30px;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 28px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 16px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 20px;
+}
+.marketing_image {
+  gap: 10px;
+}
+.marketing .marketing_title > h2 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.marketing .marketing_title > p {
+  font-size: 12px;
+  line-height: 18px;
+  max-width: 500px;
+}
+.marketing_itemtxt {
+  width: 160px;
+  height: 160px;
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+}
+.marketing_itemtxt div p {
+  font-size: 12px;
+  font-weight: 400;
+}
+.marketing_itemtxt div >img {
+  width: 14px;
+  }
+.Pellentesque_txt {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+  display: inline;
+  flex-wrap: wrap;
+}
+.Pellentesque_btn button {
+  width: 100px;
+  height: 40px;
+  padding: 6px 14px;
+  gap: 10px;
+  font-size: 12px;
+  line-height: 18px;
+}
+.footer_Company{
+  display: none;
+}
+.footer_support{
+  display: none;
+}
+.footer > :first-child> :first-child img{
+    width: 150px;
+}
+.footer > :first-child {
+  font-size: 12px;
+  line-height: 18px;
+  width: 200px;
+}
+.footer .footer_Company h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+}
+.footer .footer_support a {
+    font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+
+}
+.footer > :last-child p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+}
+.footer > :last-child input {
+  width: 160px;
+  height: 30px;
+  font-size: 10px;
+}
+}
+
+@media screen and (max-width: 600px) {
+.container{
+    width: 400px;
+}
+nav > div > button {
+  width: 72px;
+  height: 32px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.hamburger {
+  height: 30px;
+  width: 30px;
+  margin: 20px auto;
+}
+nav > div > ul.active {
+  top: 180%;
+}
+.hamburger.active span:nth-child(1) {
+  top: 60%;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+header section div h1{
+    text-align: center;
+font-size: 32px;
+font-weight: 600;
+line-height: 44px;
+}
+ header section div p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+  }
+header section div button {
+    width: 80px;
+    height: 36px;
+    padding: 6px 20px;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0 auto;
+}
+header section div img {
+    width: 180px;
+}
+header > div > div img{
+  width: 30px;
+}
+.Clients h3 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+}
+.Clients p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.Clients img{
+    width: 36px;
+}
+.Clients > :last-child {
+  column-gap: 20px;
+  row-gap: 10px;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+}
+ .Clients > :last-child  :nth-child(7){
+    grid-column: 2;
+  }
+.community > :first-child h3 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  display: block;
+  width: 400px;
+}
+.community > :first-child p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+}
+.community > :last-child{
+  display: grid;
+  grid-template-columns: auto auto;
+  row-gap: 20px;
+}
+.community > :last-child div {
+  width: 190px;
+  height: 250px;
+  padding: 12px 20px;
+  gap: 8px;
+}
+.community > :last-child div :nth-child(3){
+  grid-column: 2;
+}
+.community > :last-child div img {
+  width: 40px;
+}
+.community > :last-child div h4{
+    font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.community > :last-child div span {
+  font-size: 12px;
+  line-height: 20px;
+}
+.Pixelgrade {
+  display: block;
+  text-align: center;
+  margin: 80px auto 0;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  margin: 30px auto;
+  width: 400px;
+}
+.Pixelgrade > :first-child img{
+    max-width:230px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 12px;
+  line-height: 20px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.Pixelgrade > :last-child button {
+  width: 86px;
+  height: 34px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.reinvent {
+  margin: 50px 0;
+  padding: 60px 0;
+}
+.reinvent > div > :first-child h3{
+    font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: center;
+}
+.reinvent > div > :first-child p {
+  font-size: 12px;
+  line-height: 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.reinvent > div > :last-child {
+  margin: 0 auto;
+  padding-left: 60px;
+  column-gap: 0;
+}
+.reinvent > div > :last-child > div{
+  width: 200px;
+}
+.reinvent > div > :last-child > div img {
+  width: 30px;
+  margin-right: 18px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.design > :first-child{
+    margin-bottom: 36px;
+}
+.design > :last-child > h3{
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+  width: 400px;
+}
+.design > :last-child > p {
+  width: 400px;
+  font-size: 12px;
+  line-height: 22px;
+  text-align: center;
+  display: flex;
+  margin: 30px auto;
+}
+.design > :last-child > button {
+  width: 90px;
+  height: 36px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.design > :first-child > img {
+  width: 220px;
+}
+.Smith_image img {
+  width: 200px;
+}
+.Smith_discription :first-child p {
+  font-size: 12px;
+  line-height: 24px;
+  text-align: center;
+  width: 400px;
+  margin: 20px auto;
+}
+.Smith_discription :first-child h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: center;
+}
+.Smith_discription :first-child span {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+
+}
+.Smith_discription .Smith_logos > :first-child {
+  display: grid;
+  gap: 50px;
+  row-gap: 30px;
+  grid-template-columns: auto auto auto;
+}
+.Smith_discription .Smith_logos {
+  flex-direction: column;
+  gap: 30px;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 28px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 14px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 16px;
+}
+.marketing_image {
+  gap: 10px;
+  display: grid;
+  width: 280px;
+  margin: 0 auto;
+}
+.marketing .marketing_title > h2 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.marketing .marketing_title > p {
+  font-size: 12px;
+  line-height: 18px;
+  max-width: 500px;
+}
+.marketing_itemtxt {
+  width: 260px;
+  height: 120px;
+  margin: 10px auto;
+  
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+}
+.marketing_itemtxt div p {
+  font-size: 12px;
+  font-weight: 400;
+}
+.marketing_itemtxt div >img {
+  width: 14px;
+}
+.Pellentesque {
+  margin-top: 40px;
+  padding: 60px 0;
+}
+.Pellentesque_txt {
+  font-weight: 400;
+    font-size: 12px;
+  line-height: 24px;
+  text-align: center;
+  display: inline;
+  flex-wrap: wrap;
+}
+.Pellentesque_btn button {
+  width: 100px;
+  height: 40px;
+  padding: 6px 14px;
+  gap: 10px;
+  font-size: 12px;
+  line-height: 18px;
+}
+.footer {
+  display: grid;
+  grid-template-columns: auto;
+  margin: 0 auto;
+  text-align: center;
+  justify-content: center;
+}
+.footer > :first-child> :first-child img{
+    width: 200px;
+}
+.footer > :first-child {
+  font-size: 12px;
+  line-height: 18px;
+  width: 200px;
+}
+.footer .footer_Company h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+}
+.footer .footer_support a {
+    font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+
+}
+.footer > :last-child p {
+  margin-top: 20px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+}
+.footer > :last-child input {
+  width: 200px;
+  height: 30px;
+  font-size: 10px;
+}
+}
+
+@media screen and (max-width: 500px) {
+.container{
+    width: 300px;
+}
+nav {
+  justify-content: center;
+  display: grid;
+  grid-template-columns: auto;
+  row-gap: 10px;
+}
+nav > div img {
+  width: 44px;
+  height: 30px;
+  margin-right: 12px;
+}
+nav > div h3 {
+  font-size: 32px;
+}
+nav > div > button {
+  width: 72px;
+  height: 32px;
+  font-size: 12px;
+  font-weight: 500;
+}
+nav :last-child {
+  column-gap: 0;
+  justify-content: center;
+}
+.hamburger {
+  margin: 26px auto;
+  }
+nav > div > ul.active {
+  left: 55%;
+}
+nav > div > ul.active {
+  grid-template-columns: auto auto;
+}
+.loginbtn_pad{
+    margin-top: 150px;
+}
+header section {
+  margin-top: 20px;
+  padding: 0 ;
+}
+header section div h1{
+    text-align: center;
+font-size: 32px;
+font-weight: 600;
+line-height: 44px;
+}
+ header section div p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+  }
+header section div button {
+    width: 80px;
+    height: 36px;
+    padding: 6px 20px;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0 auto;
+}
+header section div img {
+    width: 180px;
+}
+header > div > div img{
+  width: 30px;
+}
+.Clients h3 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+}
+.Clients p {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: center;
+}
+.Clients img{
+    width: 36px;
+}
+.Clients > :last-child {
+  column-gap: 20px;
+  row-gap: 10px;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+}
+ .Clients > :last-child  :nth-child(7){
+    grid-column: 2;
+  }
+.community > :first-child h3 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  display: block;
+  width: 300px;
+}
+.community > :first-child p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+}
+.community > :last-child{
+  display: grid;
+  grid-template-columns: auto ;
+  justify-content: center;
+  row-gap: 20px;
+}
+.community > :last-child div {
+  width: 250px;
+  height: 200px;
+  padding: 12px 20px;
+  gap: 8px;
+}
+.community > :last-child div :nth-child(3){
+  grid-column: 2;
+}
+.community > :last-child div img {
+  width: 40px;
+}
+.community > :last-child div h4{
+    font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  justify-content: center;
+}
+.community > :last-child div span {
+  font-size: 12px;
+  line-height: 20px;
+}
+.Pixelgrade {
+  display: block;
+  text-align: center;
+  margin: 80px auto 0;
+}
+.Pixelgrade > :last-child h3{
+    font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  margin: 30px auto;
+  width: 280px;
+}
+.Pixelgrade > :first-child img{
+    max-width:230px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 12px;
+  line-height: 20px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.Pixelgrade > :last-child button {
+  width: 86px;
+  height: 34px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.reinvent {
+  margin: 30px 0;
+  padding: 40px 0;
+}
+.reinvent > div > :first-child h3{
+    font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: center;
+}
+.reinvent > div > :first-child p {
+  font-size: 12px;
+  line-height: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.reinvent > div > :last-child {
+  margin: 0 auto;
+  padding-left: 0;
+  column-gap: 0;
+  justify-content: space-between;
+}
+.reinvent > div > :last-child > div{
+  width: 130px;
+}
+.reinvent > div > :last-child > div img {
+  width: 24px;
+  margin-right: 14px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.design {
+  padding: 0 ;
+}
+.design > :first-child{
+    margin-bottom: 36px;
+}
+.design > :last-child > h3{
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+  width: 300px;
+}
+.design > :last-child > p {
+  width: 300px;
+  font-size: 12px;
+  line-height: 22px;
+  text-align: center;
+  display: flex;
+  margin: 30px auto;
+}
+.design > :last-child > button {
+  width: 90px;
+  height: 36px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.design > :first-child > img {
+  width: 150px;
+}
+.Smith_image img {
+  width: 170px;
+}
+.Smith_discription :first-child p {
+  font-size: 10px;
+  line-height: 24px;
+  text-align: center;
+  width: 300px;
+  margin: 20px auto;
+}
+.Smith_discription :first-child h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: center;
+}
+.Smith_discription :first-child span {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+
+}
+.Smith_discription .Smith_logos > :first-child {
+  display: grid;
+  gap: 50px;
+  row-gap: 30px;
+  grid-template-columns: auto auto auto;
+}
+.Smith_discription .Smith_logos {
+  flex-direction: column;
+  gap: 30px;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 28px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 14px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 16px;
+}
+.marketing_image {
+  gap: 10px;
+  display: grid;
+  width: 280px;
+  margin: 0 auto;
+}
+.marketing .marketing_title > h2 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.marketing .marketing_title > p {
+  font-size: 12px;
+  line-height: 18px;
+  max-width: 500px;
+}
+.marketing_itemtxt {
+  width: 260px;
+  height: 120px;
+  margin: 10px auto;
+  
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 18px;
+}
+.marketing_itemtxt div p {
+  font-size: 12px;
+  font-weight: 400;
+}
+.marketing_itemtxt div >img {
+  width: 14px;
+}
+.Pellentesque {
+  margin-top: 40px;
+  padding: 60px 0;
+}
+.Pellentesque_txt {
+  font-weight: 400;
+    font-size: 12px;
+  line-height: 24px;
+  text-align: center;
+  display: inline;
+  flex-wrap: wrap;
+}
+.Pellentesque_btn button {
+  width: 100px;
+  height: 40px;
+  padding: 6px 14px;
+  gap: 10px;
+  font-size: 12px;
+  line-height: 18px;
+}
+.footer {
+  display: grid;
+  grid-template-columns: auto;
+  margin: 0 auto;
+  text-align: center;
+  justify-content: center;
+  
+}
+footer{
+  padding: 30px 0;
+}
+.footer > :first-child> :first-child img{
+    width: 200px;
+}
+.footer > :first-child {
+  font-size: 12px;
+  line-height: 18px;
+  width: 200px;
+}
+.footer .footer_Company h3 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 26px;
+}
+.footer .footer_support a {
+    font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+
+}
+.footer > :last-child p {
+  margin-top: 20px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+}
+.footer > :last-child input {
+  width: 200px;
+  height: 30px;
+  font-size: 10px;
+}
+.footer > :last-child {
+  padding-bottom: 40px;
+}
+}
+
+@media screen and (max-width: 350px) {
+.container{
+    width: 200px;
+}
+nav {
+  justify-content: center;
+  display: grid;
+  grid-template-columns: auto;
+  row-gap: 10px;
+}
+nav > div img {
+  width: 44px;
+  height: 30px;
+  margin-right: 12px;
+}
+nav > div h3 {
+  font-size: 32px;
+}
+nav > div > button {
+  width: 72px;
+  height: 32px;
+  font-size: 12px;
+  font-weight: 500;
+}
+nav :last-child {
+  column-gap: 0;
+  justify-content: center;
+}
+nav > div > ul > li {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+}
+nav > div > ul.active {
+  grid-template-columns: auto auto;
+  padding: 10px;
+  left: 50%;
+}
+.loginbtn_pad {
+  margin-top: 130px;
+}
+header section {
+  margin-top: 20px;
+  padding: 0 ;
+}
+header section div h1{
+    text-align: center;
+font-size: 24px;
+font-weight: 600;
+line-height: 38px;
+}
+ header section div p {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+  }
+header section div button {
+    width: 80px;
+    height: 36px;
+    padding: 6px 20px;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0 auto;
+}
+header section div img {
+    width: 140px;
+}
+header > div > div img{
+  width: 26px;
+}
+.Clients h3 {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+}
+.Clients p {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: center;
+}
+.Clients img{
+    width: 36px;
+}
+.Clients > :last-child {
+  column-gap: 20px;
+  row-gap: 10px;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+}
+ .Clients > :last-child  :nth-child(7){
+    grid-column: 2;
+  }
+.community > :first-child h3 {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  display: block;
+  width: 200px;
+}
+.community > :first-child p {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 18px;
+}
+.community > :last-child{
+  display: grid;
+  grid-template-columns: auto ;
+  justify-content: center;
+  row-gap: 20px;
+}
+.community > :last-child div {
+  width: 180px;
+  height: 220px;
+  padding: 12px 20px;
+  gap: 8px;
+}
+.community > :last-child div :nth-child(3){
+  grid-column: 2;
+}
+.community > :last-child div img {
+  width: 40px;
+}
+.community > :last-child div h4{
+    font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  justify-content: center;
+}
+.community > :last-child div span {
+  font-size: 12px;
+  line-height: 20px;
+}
+.Pixelgrade {
+  display: block;
+  text-align: center;
+  margin: 40px auto 0;
+}
+.Pixelgrade > :last-child h3{
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28px;
+  margin: 30px auto;
+  width: 180px;
+}
+.Pixelgrade > :first-child img{
+    max-width:150px;
+}
+.Pixelgrade > :last-child p {
+  font-size: 10px;
+  line-height: 20px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.Pixelgrade > :last-child button {
+  width: 86px;
+  height: 34px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.reinvent {
+  margin: 30px 0;
+  padding: 40px 0;
+}
+.reinvent > div > :first-child h3{
+    font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  text-align: center;
+}
+.reinvent > div > :first-child p {
+  font-size: 12px;
+  line-height: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.reinvent > div > :last-child {
+  margin: 0 auto;
+  padding-left: 0;
+  column-gap: 0;
+  justify-content: space-between;
+  grid-template-columns: auto ;
+  justify-content: center;
+  row-gap: 20px;
+}
+.reinvent > div > :last-child > div{
+  width: 130px;
+}
+.reinvent > div > :last-child > div img {
+  width: 24px;
+  margin-right: 14px;
+}
+.reinvent > div > :last-child > div p {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.reinvent > div > :last-child > div span {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.design {
+  padding: 0 ;
+}
+.design > :first-child{
+    margin-bottom: 30px;
+}
+.design > :last-child > h3{
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  text-align: center;
+  width: 200px;
+}
+.design > :last-child > p {
+  width: 200px;
+  font-size: 10px;
+  line-height: 22px;
+  text-align: center;
+  display: flex;
+  margin: 20px auto;
+}
+.design > :last-child > button {
+  width: 90px;
+  height: 36px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 20px;
+}
+.design > :first-child > img {
+  width: 130px;
+}
+.Smith_image img {
+  width: 150px;
+}
+.Smith_discription :first-child p {
+  font-size: 10px;
+  line-height: 24px;
+  text-align: center;
+  width: 200px;
+  margin: 20px auto;
+}
+.Smith_discription :first-child h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+  text-align: center;
+}
+.Smith_discription :first-child span {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 24px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+
+}
+.Smith_discription .Smith_logos > :first-child {
+  display: grid;
+  gap: 50px;
+  row-gap: 30px;
+  grid-template-columns: auto auto auto;
+}
+.Smith_discription .Smith_logos {
+  flex-direction: column;
+  gap: 30px;
+}
+.Smith_discription .Smith_logos > :first-child img {
+  width: 28px;
+}
+.Smith_discription .Smith_logos > :last-child {
+  gap: 6px;
+  font-size: 14px;
+}
+.Smith_discription .Smith_logos > :last-child img {
+  width: 16px;
+}
+.marketing_image {
+  gap: 10px;
+  display: grid;
+  width: 200px;
+  margin: 0 auto;
+}
+.marketing .marketing_title > h2 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+}
+.marketing .marketing_title > p {
+  font-size: 10px;
+  line-height: 18px;
+  max-width: 500px;
+}
+.marketing_itemtxt {
+  width: 180px;
+  height: 130px;
+  margin: 10px auto;
+  
+}
+.marketing_itemtxt h3 {
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 18px;
+}
+.marketing_itemtxt div p {
+  font-size: 12px;
+  font-weight: 400;
+}
+.marketing_itemtxt div >img {
+  width: 14px;
+}
+.Pellentesque {
+  margin-top: 30px;
+  padding: 40px 0;
+}
+.Pellentesque_txt {
+  font-weight: 400;
+    font-size: 10px;
+  line-height: 24px;
+  text-align: center;
+  display: inline;
+  flex-wrap: wrap;
+}
+.Pellentesque_btn button {
+  width: 90px;
+  height: 36px;
+  padding: 4px 10px;
+  gap: 10px;
+  font-size: 10px;
+  line-height: 18px;
+}
+.footer {
+  display: grid;
+  grid-template-columns: auto;
+  margin: 0 auto;
+  text-align: center;
+  justify-content: center;
+  
+}
+footer{
+  padding: 30px 0;
+}
+.footer > :first-child> :first-child img{
+    width: 150px;
+}
+.footer > :first-child {
+  font-size: 10px;
+  line-height: 18px;
+  width: 200px;
+}
+.footer .footer_Company h3 {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 26px;
+}
+.footer .footer_support a {
+    font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+
+}
+.footer > :last-child p {
+  margin-top: 20px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+}
+.footer > :last-child input {
+  width: 150px;
+  height: 10px;
+  font-size: 10px;
+}
+.footer > :last-child {
+  padding-bottom: 30px;
+}
+}

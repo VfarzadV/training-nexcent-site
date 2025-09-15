@@ -1,0 +1,69 @@
+:root{
+    --black: #263238;
+    --D_Gray: #4D4D4D;
+    --Grey: #717171;
+    --L_Grey: #89939E;
+    --Grey-blue:#ABBED1;
+    --Silver:#F5F7FA;
+    --White:#FFFFFF;
+    --Primary:#28CB8B;
+    --Secondary:#263238;
+    --Info:#2194f3;
+    --Shade_1:#43A046;
+    --Shade_2:#388E3B;
+    --Shade_3:#237D31;
+    --Shade_4:#1B5E1F;
+    --Shade_5:#103E13;
+    --Tint_1:#66BB69;
+    --Tint_2:#81C784;
+    --Tint_3:#A5D6A7;
+    --Tint_4:#C8E6C9;
+    --Tint_5:#E8F5E9;
+    --Warning:#FBC02D;
+    --Error:#E53835;
+    --Success:#2E7D31;
+    font-family: Inter;
+}
+
+nav>:first-child :hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+nav :nth-child(2) :hover{
+    color: var(--Primary);
+}
+nav :nth-child(2) :active{
+    color: var(--Shade_2);
+}
+button:hover {
+    background-color: var(--Shade_1) !important;
+    transition: background-color 0.3s, color 0.3s;
+}
+button:active {
+    background-color: var(--Shade_5) !important;
+    transition: background-color 0.3s, color 0.3s;
+}
+.Clients > :last-child :hover{
+    transform: scale(1.08);
+    transition: transform 0.3s ease;
+}
+.community > :last-child div:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+.marketing_itemimg img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+.marketing_itemtxt:hover{
+    transform: scale(1.05) translateY(-30px);
+    transition: transform 0.3s ease;
+    background-color: var(--Grey-blue);
+}
+.footer .footer_Company a:hover {
+    color: var(--Shade_1);
+}
+.footer .footer_support a:hover{
+    color: var(--Shade_1);
+}
+
